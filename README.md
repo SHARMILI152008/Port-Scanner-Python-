@@ -189,3 +189,10 @@ For issues, questions, or suggestions, please open an issue on the GitHub reposi
 **Author**: SHARMILI152008
 
 **Last Updated**: 2026-07-03
+
+## Usage
+
+```bash
+python3 sql_injection_scanner.py
+```
+
